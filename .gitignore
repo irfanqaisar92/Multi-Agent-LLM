@@ -1,0 +1,40 @@
+# Python build/cache artefacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+*.egg-info/
+.venv/
+venv/
+# Secret material — NEVER upload
+.env
+.env.*
+!.env.example
+*api*key*.txt
+deepseek_key*
+secrets*
+# Local/private data, models and simulation results (review licences before public release)
+data/
+model/
+models/
+weather/
+outputs/
+AgenticOutput/
+run_logs/
+*.joblib
+*.epw
+*.idf
+*.sqlite
+*.sql
+# Generated evaluation files, figures and archives
+*.xlsx
+*.csv
+!SOURCE_VERSION_MANIFEST.csv
+*.zip
+*.log
+*.err
+*.eso
+*.mtr
+*.rdd
+*.html

@@ -1,0 +1,9 @@
+# Python dependencies used by the curated research scripts.
+# Record/pin exact versions for the final archival release.
+numpy
+pandas
+scikit-learn
+xgboost
+joblib
+
+# EnergyPlus 24.1 and its pyenergyplus Python API must be installed separately.
